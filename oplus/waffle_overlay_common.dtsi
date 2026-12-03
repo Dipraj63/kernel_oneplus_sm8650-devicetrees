@@ -88,8 +88,6 @@
 				type = "hot";
 			};
 		};
-		cooling-maps {
-		};
 	};
 };
 &soc {
