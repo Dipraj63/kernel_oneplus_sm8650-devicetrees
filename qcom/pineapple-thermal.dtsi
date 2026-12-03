@@ -267,25 +267,9 @@
 
 	qcom,cpufreq-cdev {
 		compatible = "qcom,cpufreq-cdev";
-		cpu_cluster0_cdev: cpu-cluster0 {
-			qcom,cpus = <&CPU0 &CPU1>;
-			#cooling-cells = <2>;
-		};
 
-		cpu_cluster1_cdev: cpu-cluster1 {
-			qcom,cpus = <&CPU2 &CPU3 &CPU4>;
-			#cooling-cells = <2>;
-		};
 
-		cpu_cluster2_cdev: cpu-cluster2 {
-			qcom,cpus = <&CPU5 &CPU6>;
-			#cooling-cells = <2>;
-		};
 
-		cpu_cluster3_cdev: cpu-cluster3 {
-			qcom,cpus = <&CPU7>;
-			#cooling-cells = <2>;
-		};
 	};
 
 	qcom,devfreq-cdev {
@@ -449,10 +433,6 @@
 		};
 
 		cooling-maps {
-			cpu200_cdev {
-				trip = <&cpu2_emerg0>;
-				cooling-device = <&cpu2_pause 1 1>;
-			};
 
 			cpu200_cdev1 {
 				trip = <&cpu2_emerg0_1>;
@@ -498,10 +478,6 @@
 		};
 
 		cooling-maps {
-			cpu201_cdev {
-				trip = <&cpu2_emerg1>;
-				cooling-device = <&cpu2_pause 1 1>;
-			};
 
 			cpu201_cdev1 {
 				trip = <&cpu2_emerg1_1>;
@@ -547,10 +523,6 @@
 		};
 
 		cooling-maps {
-			cpu210_cdev {
-				trip = <&cpu3_emerg0>;
-				cooling-device = <&cpu3_pause 1 1>;
-			};
 
 			cpu210_cdev1 {
 				trip = <&cpu3_emerg0_1>;
@@ -596,10 +568,6 @@
 		};
 
 		cooling-maps {
-			cpu211_cdev {
-				trip = <&cpu3_emerg1>;
-				cooling-device = <&cpu3_pause 1 1>;
-			};
 
 			cpu211_cdev1 {
 				trip = <&cpu3_emerg1_1>;
@@ -645,10 +613,6 @@
 		};
 
 		cooling-maps {
-			cpu220_cdev {
-				trip = <&cpu4_emerg0>;
-				cooling-device = <&cpu4_pause 1 1>;
-			};
 
 			cpu220_cdev1 {
 				trip = <&cpu4_emerg0_1>;
@@ -694,10 +658,6 @@
 		};
 
 		cooling-maps {
-			cpu221_cdev {
-				trip = <&cpu4_emerg1>;
-				cooling-device = <&cpu4_pause 1 1>;
-			};
 
 			cpu221_cdev1 {
 				trip = <&cpu4_emerg1_1>;
@@ -743,10 +703,6 @@
 		};
 
 		cooling-maps {
-			cpu100_cdev {
-				trip = <&cpu5_emerg0>;
-				cooling-device = <&cpu5_pause 1 1>;
-			};
 
 			cpu100_cdev1 {
 				trip = <&cpu5_emerg0_1>;
@@ -792,10 +748,6 @@
 		};
 
 		cooling-maps {
-			cpu101_cdev {
-				trip = <&cpu5_emerg1>;
-				cooling-device = <&cpu5_pause 1 1>;
-			};
 
 			cpu101_cdev1 {
 				trip = <&cpu5_emerg1_1>;
@@ -841,10 +793,6 @@
 		};
 
 		cooling-maps {
-			cpu110_cdev {
-				trip = <&cpu6_emerg0>;
-				cooling-device = <&cpu6_pause 1 1>;
-			};
 
 			cpu110_cdev1 {
 				trip = <&cpu6_emerg0_1>;
@@ -890,10 +838,6 @@
 		};
 
 		cooling-maps {
-			cpu111_cdev {
-				trip = <&cpu6_emerg1>;
-				cooling-device = <&cpu6_pause 1 1>;
-			};
 
 			cpu111_cdev1 {
 				trip = <&cpu6_emerg1_1>;
@@ -958,10 +902,6 @@
 		};
 
 		cooling-maps {
-			cpu120_cdev {
-				trip = <&cpu7_emerg0>;
-				cooling-device = <&cpu7_pause 1 1>;
-			};
 
 			cpu120_cdev1 {
 				trip = <&cpu7_emerg0_1>;
@@ -1013,10 +953,6 @@
 		};
 
 		cooling-maps {
-			cpu121_cdev {
-				trip = <&cpu7_emerg1>;
-				cooling-device = <&cpu7_pause 1 1>;
-			};
 
 			cpu121_cdev1 {
 				trip = <&cpu7_emerg1_1>;
@@ -1067,10 +1003,6 @@
 		};
 
 		cooling-maps {
-			cpu122_cdev {
-				trip = <&cpu7_emerg2>;
-				cooling-device = <&cpu7_pause 1 1>;
-			};
 
 			cpu122_cdev1 {
 				trip = <&cpu7_emerg2_1>;
@@ -1116,10 +1048,6 @@
 		};
 
 		cooling-maps {
-			cpu000_cdev {
-				trip = <&cpu0_emerg>;
-				cooling-device = <&cpu0_pause 1 1>;
-			};
 
 			cpu000_cdev1 {
 				trip = <&cpu0_emerg1>;
@@ -1165,10 +1093,6 @@
 		};
 
 		cooling-maps {
-			cpu010_cdev {
-				trip = <&cpu1_emerg>;
-				cooling-device = <&cpu1_pause 1 1>;
-			};
 
 			cpu010_cdev1 {
 				trip = <&cpu1_emerg1>;
@@ -1416,10 +1340,6 @@
 				cooling-device = <&ddr_cdev 3 3>;
 			};
 
-			ddr_prime_cdev1 {
-				trip = <&ddr_config1>;
-				cooling-device = <&cpu_cluster3_cdev 2 2>;
-			};
 		};
 	};
 
@@ -1532,10 +1452,6 @@
 				cooling-device = <&ddr_cdev 1 1>;
 			};
 
-			gpu0_prime_cdev1 {
-				trip = <&gpu0_tj_cfg1>;
-				cooling-device = <&cpu_cluster3_cdev 1 1>;
-			};
 		};
 	};
 
@@ -1591,10 +1507,6 @@
 				cooling-device = <&ddr_cdev 1 1>;
 			};
 
-			gpu1_prime_cdev1 {
-				trip = <&gpu1_tj_cfg1>;
-				cooling-device = <&cpu_cluster3_cdev 1 1>;
-			};
 		};
 	};
 
@@ -1650,10 +1562,6 @@
 				cooling-device = <&ddr_cdev 1 1>;
 			};
 
-			gpu2_prime_cdev1 {
-				trip = <&gpu2_tj_cfg1>;
-				cooling-device = <&cpu_cluster3_cdev 1 1>;
-			};
 		};
 	};
 
@@ -1709,10 +1617,6 @@
 				cooling-device = <&ddr_cdev 1 1>;
 			};
 
-			gpu3_prime_cdev1 {
-				trip = <&gpu3_tj_cfg1>;
-				cooling-device = <&cpu_cluster3_cdev 1 1>;
-			};
 		};
 	};
 
@@ -1768,10 +1672,6 @@
 				cooling-device = <&ddr_cdev 1 1>;
 			};
 
-			gpu4_prime_cdev1 {
-				trip = <&gpu4_tj_cfg1>;
-				cooling-device = <&cpu_cluster3_cdev 1 1>;
-			};
 		};
 	};
 
@@ -1827,10 +1727,6 @@
 				cooling-device = <&ddr_cdev 1 1>;
 			};
 
-			gpu5_prime_cdev1 {
-				trip = <&gpu5_tj_cfg1>;
-				cooling-device = <&cpu_cluster3_cdev 1 1>;
-			};
 		};
 	};
 
@@ -1886,10 +1782,6 @@
 				cooling-device = <&ddr_cdev 1 1>;
 			};
 
-			gpu6_prime_cdev1 {
-				trip = <&gpu6_tj_cfg1>;
-				cooling-device = <&cpu_cluster3_cdev 1 1>;
-			};
 		};
 	};
 
@@ -1945,10 +1837,6 @@
 				cooling-device = <&ddr_cdev 1 1>;
 			};
 
-			gpu7_prime_cdev1 {
-				trip = <&gpu7_tj_cfg1>;
-				cooling-device = <&cpu_cluster3_cdev 1 1>;
-			};
 		};
 	};
 
