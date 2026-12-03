@@ -78,7 +78,7 @@
 				type = "active";
 			};
 			ipa_control_temp: ipa-control-temp {
-				temperature = <56000>;
+				temperature = <63000>;
 				hysteresis = <2000>;
 				type = "passive";
 			};

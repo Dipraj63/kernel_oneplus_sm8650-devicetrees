@@ -1498,13 +1498,13 @@
 			};
 
 			gpu0_tj_cfg0: tj_cfg0 {
-				temperature = <98000>;
+				temperature = <105000>;
 				hysteresis = <3000>;
 				type = "passive";
 			};
 
 			gpu0_tj_cfg1: tj_cfg1 {
-				temperature = <103000>;
+				temperature = <110000>;
 				hysteresis = <4000>;
 				type = "passive";
 			};
@@ -1557,13 +1557,13 @@
 			};
 
 			gpu1_tj_cfg0: tj_cfg0 {
-				temperature = <98000>;
+				temperature = <105000>;
 				hysteresis = <3000>;
 				type = "passive";
 			};
 
 			gpu1_tj_cfg1: tj_cfg1 {
-				temperature = <103000>;
+				temperature = <110000>;
 				hysteresis = <4000>;
 				type = "passive";
 			};
@@ -1616,13 +1616,13 @@
 			};
 
 			gpu2_tj_cfg0: tj_cfg0 {
-				temperature = <98000>;
+				temperature = <105000>;
 				hysteresis = <3000>;
 				type = "passive";
 			};
 
 			gpu2_tj_cfg1: tj_cfg1 {
-				temperature = <103000>;
+				temperature = <110000>;
 				hysteresis = <4000>;
 				type = "passive";
 			};
@@ -1675,13 +1675,13 @@
 			};
 
 			gpu3_tj_cfg0: tj_cfg0 {
-				temperature = <98000>;
+				temperature = <105000>;
 				hysteresis = <3000>;
 				type = "passive";
 			};
 
 			gpu3_tj_cfg1: tj_cfg1 {
-				temperature = <103000>;
+				temperature = <110000>;
 				hysteresis = <4000>;
 				type = "passive";
 			};
@@ -1734,13 +1734,13 @@
 			};
 
 			gpu4_tj_cfg0: tj_cfg0 {
-				temperature = <98000>;
+				temperature = <105000>;
 				hysteresis = <3000>;
 				type = "passive";
 			};
 
 			gpu4_tj_cfg1: tj_cfg1 {
-				temperature = <103000>;
+				temperature = <110000>;
 				hysteresis = <4000>;
 				type = "passive";
 			};
@@ -1793,13 +1793,13 @@
 			};
 
 			gpu5_tj_cfg0: tj_cfg0 {
-				temperature = <98000>;
+				temperature = <105000>;
 				hysteresis = <3000>;
 				type = "passive";
 			};
 
 			gpu5_tj_cfg1: tj_cfg1 {
-				temperature = <103000>;
+				temperature = <110000>;
 				hysteresis = <4000>;
 				type = "passive";
 			};
@@ -1852,13 +1852,13 @@
 			};
 
 			gpu6_tj_cfg0: tj_cfg0 {
-				temperature = <98000>;
+				temperature = <105000>;
 				hysteresis = <3000>;
 				type = "passive";
 			};
 
 			gpu6_tj_cfg1: tj_cfg1 {
-				temperature = <103000>;
+				temperature = <110000>;
 				hysteresis = <4000>;
 				type = "passive";
 			};
@@ -1911,13 +1911,13 @@
 			};
 
 			gpu7_tj_cfg0: tj_cfg0 {
-				temperature = <98000>;
+				temperature = <105000>;
 				hysteresis = <3000>;
 				type = "passive";
 			};
 
 			gpu7_tj_cfg1: tj_cfg1 {
-				temperature = <103000>;
+				temperature = <110000>;
 				hysteresis = <4000>;
 				type = "passive";
 			};
